@@ -4,7 +4,6 @@ Projet personnel d’audit simulé : contrôles physiques, environnementaux et s
 
 > **Scénario fictif.** L’entreprise, les constats et les preuves sont inventés. Ce document ne correspond à aucun audit réel et ne certifie aucune conformité.
 
-**[Consulter la grille complète (PDF)](Makosso_grille_audit_local_informatique.pdf)**
 
 ## Objectif
 
