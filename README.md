@@ -2,7 +2,7 @@
 
 Projet personnel d’audit simulé : contrôles physiques, environnementaux et sauvegardes d’un local informatique.
 
-> **Scénario fictif.** L’entreprise, les constats et les preuves sont inventés. Ce document ne correspond à aucun audit réel et ne certifie aucune conformité.
+> **Scénario fictif.** L’entreprise, les constats et les preuves sont inventés. Ce document ne correspond à aucun audit réel .
 
 
 ## Objectif
